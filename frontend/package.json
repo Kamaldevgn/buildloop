@@ -1,0 +1,20 @@
+{
+  "name": "buildloop-frontend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon --watch vite.config.js --ext js --exec \"vite --host 0.0.0.0\"",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "lucide-react": "^1.91.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/plugin-react": "^6.3.1",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.3"
+  }
+}

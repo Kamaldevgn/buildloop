@@ -1,0 +1,26 @@
+{
+  "name": "buildloop",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "frontend",
+    "server"
+  ],
+  "scripts": {
+    "dev": "concurrently -k -n api,web -c green,blue \"npm:dev --workspace=server\" \"npm:dev --workspace=frontend\"",
+    "build": "npm run build --workspace=frontend",
+    "test": "npm test --workspace=server",
+    "seed": "npm run seed --workspace=server",
+    "start": "npm run start --workspace=server",
+    "format": "prettier --write \"frontend/src/**/*.{js,jsx,css}\" \"server/src/**/*.js\" \"server/test/**/*.js\" \"docs/**/*.md\" README.md",
+    "format:check": "prettier --check \"frontend/src/**/*.{js,jsx,css}\" \"server/src/**/*.js\" \"server/test/**/*.js\" \"docs/**/*.md\" README.md"
+  },
+  "dependencies": {
+    "concurrently": "^10.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11",
+    "prettier": "^3.10.3"
+  }
+}

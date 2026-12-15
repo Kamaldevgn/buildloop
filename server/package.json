@@ -1,0 +1,28 @@
+{
+  "name": "buildloop-server",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon src/index.js",
+    "start": "node src/index.js",
+    "seed": "node src/seed-demo.js",
+    "admin:grant": "node src/grant-admin.js",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "jsonwebtoken": "^9.0.3",
+    "mongodb": "^7.9.1",
+    "mongoose": "^9.13.5",
+    "multer": "^2.5.0",
+    "yazl": "^3.3.1"
+  },
+  "devDependencies": {
+    "@types/multer": "^2.3.0",
+    "supertest": "^7.3.2",
+    "vitest": "^5.1.2"
+  }
+}
